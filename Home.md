@@ -1,4 +1,4 @@
-Welcome to the Stencila wiki! This is a place for documentation that will eventually get incorporated into our main documentation. It's a place for people who haven't yet got the hang of Github to contribute documentation .
+_Welcome to the Stencila wiki! This is a place for documentation that will eventually get incorporated into our main documentation. It's a place for people who haven't yet got the hang of Github to contribute documentation or for quickly writing docs outside of our usual Pull Request review process._
 
 # Getting started
 
