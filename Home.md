@@ -8,7 +8,7 @@ Tips for getting started with Stencila Desktop and Stencila package for R, Pytho
 
 The Stencila Desktop is the main application that you'll use to read and write Stencila Documents. It's available as a binary executable for Linux, Mac and Windows.
 
-### Linux Install
+### Linux
 
 Download the AppImage file for the latest [Stencila Desktop release]( https://github.com/stencila/desktop/releases) then,
 
@@ -21,16 +21,14 @@ $ ./stencila-desktop-*.AppImage
 ```
 [AppImage](http://appimage.org/) is a format for distributing applications for Linux and, on most distributions, will not require the installation of any dependencies.
 
-### Mac Install
+### Mac
 
 Download the `.dmg` file for the latest [Stencila Desktop release]( https://github.com/stencila/desktop/releases) then,
 
 - double click the .dmg to make its content available (name will show up in the Finder sidebar)
-- usually a window opens showing the content as well
 - drag the application from the .dmg window into /Applications to install (may need an administrator password)
 - wait for the copy process to finish
 - eject the .dmg (by clicking the eject button in the Sidebar)
 
 Thanks to [patrix](https://apple.stackexchange.com/a/64848) for these instructions.
-
 
