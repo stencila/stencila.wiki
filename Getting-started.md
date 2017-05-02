@@ -70,3 +70,24 @@ Or at the system shell:
 ```bash
 python -m stencila
 ```
+
+## Stencila Node.js package
+
+The Node.js package is on NPM so just,
+
+```bash
+npm install stencila-node
+```
+
+Then start serving the embedded Stencila Host from within a Node console:
+
+```js
+const stencila = require('stencila-node')
+stencila.host.start()
+```
+
+Or from the system shell:
+
+```bash
+./node_modules/.bin/stencila-node
+```
