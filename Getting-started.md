@@ -49,3 +49,24 @@ Or at the system shell:
 ```bash
 RScript -e 'stencila::run()'
 ```
+
+## Stencila Python package
+
+The Python package isn't on PyPI yet, but you can install using pip:
+
+```bash
+pip install --user https://github.com/stencila/py/archive/master.zip
+```
+
+Then start serving the embedded Stencila Host from within your favourite Python console:
+
+```python
+import stencila
+stencila.start()
+```
+
+Or at the system shell:
+
+```bash
+python -m stencila
+```
