@@ -32,3 +32,22 @@ Download the `.dmg` file for the latest [Stencila Desktop release]( https://gith
 
 Thanks to [patrix](https://apple.stackexchange.com/a/64848) for these instructions.
 
+## Stencila R Package
+
+The R package isn't on CRAN yet, but you can install it using the [`devtools`](https://github.com/hadley/devtools) package,
+
+```r
+devtools::install_github("stencila/r")
+```
+
+Then start serving the embedded Stencila Host from within your favourite R console (e.g. RStudio):
+
+```r
+stencila:::start()
+```
+
+Or at the system shell:
+
+```bash
+RScript -e 'stencila::run()'
+```
