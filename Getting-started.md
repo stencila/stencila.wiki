@@ -47,7 +47,7 @@ stencila:::start()
 Or at the system shell:
 
 ```bash
-RScript -e 'stencila::run()'
+RScript -e 'stencila:::run()'
 ```
 
 ## Stencila Python package
