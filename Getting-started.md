@@ -38,16 +38,10 @@ The R package isn't on CRAN yet, but you can install it using the [`devtools`](h
 devtools::install_github("stencila/r")
 ```
 
-Then start serving the embedded Stencila Host from within your favourite R console (e.g. RStudio):
+Then install the package's manifest so that it can be found by the Stencila Desktop and Stencila packages for other languages.
 
 ```r
-stencila:::start()
-```
-
-Or at the system shell:
-
-```bash
-RScript -e 'stencila:::run()'
+stencila:::install()
 ```
 
 ## Stencila Python package
