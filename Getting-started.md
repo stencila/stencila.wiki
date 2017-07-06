@@ -35,7 +35,7 @@ Thanks to [patrix](https://apple.stackexchange.com/a/64848) for these instructio
 If you have Docker installed our [stencila/alpha](https://hub.docker.com/r/stencila/alpha/) Docker image is the easiest way to get started with execution contexts for Python, R and Node.js.
 
 ```sh
-docker run stencila/alpha
+docker run -p 2000:2000 stencila/alpha
 ```
 
 ## Stencila R Package
