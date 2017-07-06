@@ -30,6 +30,13 @@ Download the `.dmg` file for the latest [Stencila Desktop release]( https://gith
 
 Thanks to [patrix](https://apple.stackexchange.com/a/64848) for these instructions.
 
+## Stencila Docker images
+
+If you have Docker installed our [stencila/alpha](https://hub.docker.com/r/stencila/alpha/) Docker image is the easiest way to get started with execution contexts for Python, R and Node.js.
+
+```sh
+docker run stencila/alpha
+```
 
 ## Stencila R Package
 
