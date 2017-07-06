@@ -38,7 +38,7 @@ The R package isn't on CRAN yet, but you can install it using the [`devtools`](h
 devtools::install_github("stencila/r")
 ```
 
-Then install the package's manifest so that it can be found by the Stencila Desktop and Stencila packages for other languages.
+Then install the package's manifest so that it can be found by the Stencila Desktop and Stencila packages for other languages,
 
 ```r
 stencila:::install()
@@ -52,17 +52,11 @@ The Python package isn't on PyPI yet, but you can install using pip:
 pip install --user https://github.com/stencila/py/archive/master.zip
 ```
 
-Then start serving the embedded Stencila Host from within your favourite Python console:
+Then install the package's manifest so that it can be found by the Stencila Desktop and Stencila packages for other languages,
 
 ```python
 import stencila
-stencila.start()
-```
-
-Or at the system shell:
-
-```bash
-python -m stencila
+stencila.install()
 ```
 
 ## Stencila Node.js package
@@ -73,15 +67,8 @@ The Node.js package is on NPM so just,
 npm install stencila-node
 ```
 
-Then start serving the embedded Stencila Host from within a Node console:
-
-```js
-const stencila = require('stencila-node')
-stencila.host.start()
-```
-
-Or from the system shell:
+Then install the package's manifest so that it can be found by the Stencila Desktop and Stencila packages for other languages,
 
 ```bash
-./node_modules/.bin/stencila-node
+node -e "require('stencila-node').install()"
 ```
