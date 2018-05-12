@@ -52,7 +52,7 @@ devtools::install_github("stencila/r")
 Then install the package's manifest so that it can be found by the Stencila Desktop and Stencila packages for other languages,
 
 ```r
-stencila:::install()
+stencila:::register()
 ```
 
 ## Stencila Python package
