@@ -67,7 +67,7 @@ Then install the package's manifest so that it can be found by the Stencila Desk
 
 ```python
 import stencila
-stencila.install()
+stencila.register()
 ```
 
 ## Stencila Node.js package
